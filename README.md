@@ -14,7 +14,7 @@
 - 🌱 Currently learning: **Python** → FastAPI → Django
 - 🎯 Goal: Backend Engineer → Senior → CTO
 - 🎓 FIAP Computer Science — **starting Feb/2027**
-- 📖 Studying English daily — **A1 → B2**
+- 📖 Studying English daily — **A2–B1** → **B2**
 - 🎸 Guitar player when I'm not studying
 - 📍 São Paulo, Brazil
 
