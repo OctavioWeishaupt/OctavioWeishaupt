@@ -11,7 +11,7 @@
 ### 👤 About me
 
 - 🚀 Building my path in Software Development — backend focus, long-term vision
-- 🌱 Currently learning: **Python (OOP)** → FastAPI → Django
+- 🌱 Currently learning: **Python (OOP)** → FastAPI → PostgreSQL → Django
 - 🎯 Goal: Backend Engineer → Senior → CTO
 - 🎓 FIAP Computer Science — **starting Feb/2027**
 - 📖 Studying English daily — **A2–B1** → **B2**
@@ -34,8 +34,8 @@
 **Learning next**
 
 ![FastAPI](https://img.shields.io/badge/FASTAPI-black?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=009688)
-![Django](https://img.shields.io/badge/DJANGO-black?style=for-the-badge&logo=django&logoColor=white&labelColor=092E20)
 ![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-black?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=4169E1)
+![Django](https://img.shields.io/badge/DJANGO-black?style=for-the-badge&logo=django&logoColor=white&labelColor=092E20)
 
 ---
 
