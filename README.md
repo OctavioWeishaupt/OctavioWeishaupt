@@ -11,7 +11,7 @@
 ### 👤 About me
 
 - 🚀 Building my path in Software Development — backend focus, long-term vision
-- 🌱 Currently learning: **Python** → FastAPI → Django
+- 🌱 Currently learning: **Python (OOP)** → FastAPI → Django
 - 🎯 Goal: Backend Engineer → Senior → CTO
 - 🎓 FIAP Computer Science — **starting Feb/2027**
 - 📖 Studying English daily — **A2–B1** → **B2**
